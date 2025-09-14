@@ -1,39 +1,31 @@
 [![Athena Award Badge](https://img.shields.io/endpoint?url=https%3A%2F%2Faward.athena.hackclub.com%2Fapi%2Fbadge)](https://award.athena.hackclub.com?utm_source=readme)
-# 🧩 Maze Adventure Game
+# Maze Adventure Game
 
-This is a 2-level interactive **maze adventure game** that I built using p5.js and p5.play. In this game players will navigate through theme based mazes using arrow keys and win by reaching the end zone.
+It is an interactive 2-level **maze adventure game** I have made using p5.js and p5.play. Players will navigate theme based mazes using arrow keys in the game and win when they reach the end zone.
 
 ---
 
-## 🎮 How to Play
+## How to Play
 
-* Press the Start Game button to begin.
+* Click on Start Game to begin.
 * Use arrow keys to move your sprite (⬅️ ⬆️ ➡️ ⬇️).
-* Navigate from Start to End without being trapped by the walls.
-* Win Level 1 (Grassland) to unlock Level 2 (Sandland).
-* Complete all levels to see a "Play Again" option.
+* Travel from Start to End without being trapped by the walls.
+* Defeat Level 1 (Grassland) to unlock Level 2 (Sandland).
+* Complete all levels in order to see a "Play Again" option.
 
 ---
 
-## 🌟 Features
+## Features
 
-There are two uniquely themes maze level 🌿 Grassland and 🏜️ Sandland. The sprite movement is caused by `kb.pressing()` and there are also specially themed backgrounds for each level. The game also includes interactive buttons throughout, such as `Start Game`, `Next Level` and `Play Again`
-
----
-
-## 🔧 Libraries Used
-
-* [p5.js](https://p5js.org/)
-* [p5.play](https://molleindustria.github.io/p5.play/)
+There are two specially themed maze level Grassland and Sandland. `kb.pressing()` is used to generate sprite movement and there are also specially themed background for each level. There are also interactive buttons throughout the game, such as `Start Game`, `Next Level` and `Play Again`
 
 ---
 
-## 🧠 What I learned
 
-This creation thought me game loops and sprite interaction in p5.js. How to use conditional level logic with variables. Creating walls using groups and also how to create various buttons.
+## What I learned
+
+This assignment educated me on game loops and sprite interaction in p5.js. How to apply conditional level logic through variables. Constructing walls through groups and how to construct other buttons. 
 
 ---
 
-## 📸 Screenshot
-
-![alt text](image.png)
+<img width="613" height="407" alt="Screenshot 2025-09-13 at 7 57 48 PM" src="https://github.com/user-attachments/assets/2bbebb1d-9c4e-4ec0-bdd5-94f94dd496a7" />
